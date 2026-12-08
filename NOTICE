@@ -1,0 +1,17 @@
+ICN Alpha (Idle Compute Network) - test software
+
+Copyright (c) 2026 the Idle Compute Network project. All rights reserved.
+
+ICN Alpha is proprietary, unreleased test software. It is provided only to
+invited testers, for testing, free of charge and without any warranty. No
+licence is granted to copy, redistribute, modify, reverse-engineer or sell
+it. Please don't pass the download on.
+
+This repository holds no source code: only this notice, the testers' guide
+(README.md) and, on its Releases page, the app downloads with their
+checksums.
+
+The app includes third-party software (NVIDIA CUDA libraries, the Microsoft
+Visual C++ runtime, llama.cpp/ggml, the Manrope font and open-source Rust
+crates) under their own licences. Their notices are in
+THIRD-PARTY-NOTICES.txt and the "licenses" folder inside the download.
