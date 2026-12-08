@@ -23,7 +23,7 @@ ICN Alpha lends your PC's spare graphics power to a small test network while you
 
 ## 1. Download
 
-1. Open the [latest release](https://github.com/ChrisPowers28/icn-alpha/releases/latest) and download **ICN-Alpha-Windows-x64.zip** (about 620 MB).
+1. Open the [latest release](https://github.com/HecatonHQ/icn-alpha/releases/latest) and download **ICN-Alpha-Windows-x64.zip** (about 620 MB).
 2. *Optional check:* the release also has **ICN-Alpha-Windows-x64.zip.sha256**. Open it with Notepad. In PowerShell, run
    `Get-FileHash $HOME\Downloads\ICN-Alpha-Windows-x64.zip`
    The long number it shows must match the one in the .sha256 file. If it doesn't, don't run the app; tell the person who invited you.
