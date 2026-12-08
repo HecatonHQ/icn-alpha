@@ -14,11 +14,11 @@ ICN Alpha lends your PC's spare graphics power to a small test network while you
 - **An NVIDIA RTX card (20, 30, 40 or 50 series)** does the work on the graphics card. It needs a recent NVIDIA driver (version 580 or newer; update it from nvidia.com or the NVIDIA app).
 - **AMD, Intel and older NVIDIA cards** aren't used in this version: the app uses the processor instead. That works, but slowly.
 - **Free space** on the drive you unzip it to. The app is about 1 GB unzipped. On first start it downloads an AI model once, sized to your PC:
-  - PCs that use the processor: about 0.8 GB
-  - most RTX cards (6 to 11 GB of graphics memory): about 4.3 GB
-  - RTX cards with 12 GB or more: about 8.7 GB
+  - PCs that use the processor, or cards with less than 6 GB of graphics memory: about 0.8 GB
+  - RTX cards with 6 or 8 GB: about 4.3 GB
+  - RTX cards with 10 GB or more: about 8.7 GB
 
-  So keep about 6 GB free, or about 10 GB if your card has 12 GB or more.
+  So keep about 6 GB free, or about 10 GB if your card has 10 GB or more.
 - An internet connection.
 
 ## 1. Download
